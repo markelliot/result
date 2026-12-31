@@ -16,7 +16,7 @@ plugins {
     id("com.google.cloud.tools.jib") version "3.5.6" apply false
     id("com.palantir.consistent-versions") version "3.23.0"
     id("net.ltgt.errorprone") version "5.2.0" apply false
-    id("org.jreleaser") version "1.27.0"
+    id("org.jreleaser") version "1.28.0"
 }
 
 version = "git describe --tags".runCommand().trim() +
